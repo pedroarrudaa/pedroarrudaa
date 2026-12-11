@@ -13,7 +13,7 @@ Independent software and automation consultant. I design and build data pipeline
 
 ## Client work
 
-Since April 2025 I have worked as an independent consultant for a US technology community company that runs event calendars and newsletters in cities across the United States and Europe, on a continuous series of scoped projects. That work lives in the client's private repositories, which is why most of the activity on this profile shows as private contributions.
+Since August 2025 I have worked as an independent consultant for a US technology community company that runs event calendars and newsletters in cities across the United States and Europe, on a continuous series of scoped projects. That work lives in the client's private repositories, which is why most of the activity on this profile shows as private contributions.
 
 ## Stack
 
