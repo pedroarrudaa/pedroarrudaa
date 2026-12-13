@@ -11,6 +11,10 @@ Independent software and automation consultant. I design and build data pipeline
 - **Internal tools.** Admin dashboards, review queues and partner portals in React and Next.js.
 - **Privacy engineering.** Data disclosure and erasure endpoints, and removal lists honoured across services.
 
+## Open source
+
+- **[bodybaseline](https://github.com/pedroarrudaa/bodybaseline)**: personal baselines from wearable data. It learns what is normal for each person from sleep, resting heart rate, heart-rate variability and steps, turns deviations into findings backed by the data behind them, keeps model-written advice inside safety rules checked in code, and measures detections and false alarms on synthetic people whose truth is known. It builds on [Open Wearables](https://github.com/the-momentum/open-wearables) for data collection. Not a medical device.
+
 ## Client work
 
 Since August 2025 I have worked as an independent consultant for a US technology community company that runs event calendars and newsletters in cities across the United States and Europe, on a continuous series of scoped projects. That work lives in the client's private repositories, which is why most of the activity on this profile shows as private contributions.
