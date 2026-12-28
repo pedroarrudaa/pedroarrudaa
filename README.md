@@ -13,11 +13,12 @@ Independent software and automation consultant. I design and build data pipeline
 
 ## Open source
 
-- **[bodybaseline](https://github.com/pedroarrudaa/bodybaseline)**: personal baselines from wearable data. It learns what is normal for each person from sleep, resting heart rate, heart-rate variability and steps, turns deviations into findings backed by the data behind them, keeps model-written advice inside safety rules checked in code, and measures detections and false alarms on synthetic people whose truth is known. It builds on [Open Wearables](https://github.com/the-momentum/open-wearables) for data collection. Not a medical device.
+- **[bodybaseline](https://github.com/pedroarrudaa/bodybaseline)**: finds lasting changes in a person's wearable data by comparing them with their own usual levels, and shows the data behind each one. A language model can write advice from those findings, inside safety rules checked in code. Measured on synthetic people whose truth is known. It builds on [Open Wearables](https://github.com/the-momentum/open-wearables). Not a medical device.
+- **[hookgate](https://github.com/pedroarrudaa/hookgate)**: a webhook gateway that needs only PostgreSQL. It checks each webhook's signature, stores it once, and retries the delivery when the receiver fails. Its test harness breaks things on purpose (killed workers, database restarts, lost connections) and puts four other systems through the same failures, with the results and raw data published.
 
 ## Client work
 
-Since August 2025 I have worked as an independent consultant for a US technology community company that runs event calendars and newsletters in cities across the United States and Europe, on a continuous series of scoped projects. That work lives in the client's private repositories, which is why most of the activity on this profile shows as private contributions.
+Since August 2025 I have worked as an independent consultant on a continuous series of scoped projects: backend, frontend, automation, LLM and machine learning work. It lives in private repositories, which is why most of the activity on this profile shows as private contributions. Examples of the problems I solve are on [pedroarruda.dev](https://pedroarruda.dev).
 
 ## Stack
 
