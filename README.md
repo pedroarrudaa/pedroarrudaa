@@ -25,5 +25,6 @@ Python · FastAPI · SQLAlchemy · PostgreSQL · Playwright · asyncio · scikit
 
 ## Contact
 
-- Email: [assumpcao.pedroa@gmail.com](mailto:assumpcao.pedroa@gmail.com)
+- Website: [pedroarruda.dev](https://pedroarruda.dev)
+- Email: [contact@pedroarruda.dev](mailto:contact@pedroarruda.dev)
 - LinkedIn: [linkedin.com/in/pedroarrudaa](https://www.linkedin.com/in/pedroarrudaa/)
